@@ -1,0 +1,7 @@
+﻿train_input.npy
+train_labels.npy
+*.tf
+*.keras
+*.h5
+__pycache__/
+.ipynb_checkpoints/
