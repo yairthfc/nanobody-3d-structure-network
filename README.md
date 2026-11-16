@@ -1,8 +1,8 @@
-🧬 Nanobody 3D Structure Prediction
+Nanobody 3D Structure Prediction
 
 A deep-learning project for reconstructing nanobody 3D structures from amino-acid sequences
 
-📌 Project Overview
+Project Overview
 
 This project implements a machine-learning pipeline that predicts 3D coordinates of nanobody structures from their amino-acid sequences.
 It was developed as part of an academic assignment and includes:
@@ -25,8 +25,8 @@ Given an amino-acid sequence, predict the XYZ coordinates of key structural poin
 
 This is a simplified version of protein-structure prediction problems like AlphaFold, adapted for course-level scale.
 
-🧠 Key Features
-🔢 Sequence → Numerical Encoding
+Key Features
+Sequence → Numerical Encoding
 
 Implemented multiple representation strategies:
 
@@ -38,7 +38,7 @@ Learned embeddings
 
 Data preprocessing logic is encapsulated in utils.py.
 
-🧱 Custom Neural Network Architecture
+Custom Neural Network Architecture
 
 The model (in net.py / net.ipynb) includes:
 
@@ -50,17 +50,17 @@ Residual connections (ResNet-style)
 
 A coordinate regression head for predicting XYZ values
 
-📦 Dataset Handling
+Dataset Handling
 
 Uses:
 
-train_input.npy — numerical sequence representation
+train_input.npy: numerical sequence representation
 
-train_labels.npy — 3D coordinate matrices
+train_labels.npy: 3D coordinate matrices
 
 Automatic batching, normalization, and shape verification
 
-🎯 Training & Evaluation
+Training & Evaluation
 
 Training script includes:
 
@@ -72,7 +72,7 @@ Model saving
 
 MSE-based evaluation metrics
 
-🧪 Testing & Output
+Testing & Output
 
 trained_model.tf allows inference without retraining.
 You can load it and run:
@@ -81,7 +81,7 @@ from tensorflow import keras
 model = keras.models.load_model("trained_model.tf")
 pred = model.predict(sample_input)
 
-📁 Project Structure
+Project Structure
 nanobody-3d-structure/
 │
 ├── net.ipynb                 # Training notebook
@@ -97,7 +97,7 @@ nanobody-3d-structure/
 │
 └── README.md                 # (This file)
 
-🚀 How to Run the Project
+How to Run the Project
 1. Clone the repository
 git clone https://github.com/yairthfc/Nanobody-Structure-NN.git
 cd Nanobody-Structure-NN
@@ -131,7 +131,7 @@ encoded = preprocess_sequence(sequence)
 prediction = model.predict(encoded)
 print(prediction)
 
-📊 Results Summary
+Results Summary
 
 The model produces structured XYZ coordinate matrices for each sequence.
 Performance evaluation is included in the PDF report (ex3_answers.pdf), including:
@@ -144,7 +144,7 @@ Observed strengths & weaknesses
 
 Improvement suggestions
 
-🛠️ Technologies Used
+Technologies Used
 
 Python
 
@@ -156,13 +156,13 @@ Matplotlib
 
 Jupyter Notebook
 
-📬 Contact
+Contact
 
 If you have questions, ideas, or want to collaborate, feel free to reach out!
 
 Yair Mahfud
-📧 yairthfc@gmail.com
+yairthfc@gmail.com
 
-🔗 https://www.linkedin.com/in/yairmahfud
+https://www.linkedin.com/in/yairmahfud
 
-🐙 https://github.com/yairthfc
+https://github.com/yairthfc
